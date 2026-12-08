@@ -219,6 +219,17 @@
     font-size:15px; color:var(--muted); max-width:56ch;
   }
 
+  /* ---------- projects ---------- */
+  .project-article{ margin-top:44px; max-width:72ch; }
+  .project-article h3{ font-size:clamp(22px, 2.8vw, 30px); line-height:1.2; }
+  .project-subtitle{ margin:12px 0 0; font-size:17px; color:var(--ink); font-weight:500; }
+  .project-article p{ margin-top:18px; }
+  .works-cited{ margin-top:32px; padding-top:20px; border-top:1px solid var(--line); }
+  .works-cited h4{
+    margin:0 0 8px; font-size:12.5px; font-weight:500;
+    color:var(--muted); font-family:"IBM Plex Mono", monospace;
+  }
+
   /* ---------- resume ---------- */
   .subhead{
     font-size:12.5px; color:var(--muted); font-family:"IBM Plex Mono", monospace;
@@ -304,6 +315,7 @@
     <nav class="links" id="navLinks">
       <a href="#forecast" data-sec="forecast">Forecast</a>
       <a href="#mission" data-sec="mission">Mission</a>
+      <a href="#projects" data-sec="projects">Projects</a>
       <a href="#resume" data-sec="resume">Resume</a>
       <a href="#contact" data-sec="contact">Contact</a>
     </nav>
@@ -376,11 +388,41 @@
   </div>
 </section>
 
+<!-- ================= PROJECTS ================= -->
+<section class="wrap" id="projects">
+  <div class="head">
+    <div>
+      <span class="num">03</span>
+      <h2>Projects</h2>
+    </div>
+    <div>
+      <p class="summary-block">Selected work and evidence of learning.</p>
+    </div>
+  </div>
+  <article class="project-article">
+    <h3>EOL: Evidence of Learning</h3>
+    <h4 class="project-subtitle">Building The Habits For A Career In Cybersecurity</h4>
+    <div class="dl-row" style="margin-top:24px;">
+      <a class="btn" href="assets/Fall_Showcase_Presentation.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>
+        View Fall Showcase Presentation (PDF)
+      </a>
+    </div>
+    <p>In The Seven Habits of Highly Effective People, Covey explores how individuals can become more effective by developing their character, taking responsibility, and improving their interactions with others. The author divides these seven habits into 3 stages known as independence, interdependence, and continuous self-improvement. Additionally, some of the crucial principles that were discussed in the book were beginning with a clear goal and prioritizing important responsibilities first. Together, these habits establish the framework for making intentional decisions rather than simply reacting to everyday tasks (Covey 313).</p>
+    <p>One idea that appealed to me was the concept of being busy vs. being productive (Covey 80). For instance, I used to evaluate how much I have progressed in life with how many activities or responsibilities I can manage at once. However, the author's emphasis on prioritization made me reflect on whether the time that I spend working actually equates to progression towards my long term goals. This turning point was relevant to my interest in computer science because of how instant the evolution of technology is in this field, and simply spending hours coding does not necessarily mean I am improving as a programmer. It is the act of taking initiative to learn the emerging concepts that are unfamiliar to me is what will be more valuable than waiting for someone else to assign this next step for me.</p>
+    <p>Another principle that I also found helpful was beginning with the end in mind (Covey 80). In a technology oriented career like cybersecurity, I find it easy to become more focused on completing an individual task rather than considering the larger purpose that lies behind it. Take for example, writing a program that theoretically works is different from developing software that is reliable, efficient, and is practically useful for its intended users. Specifically, in areas such as cybersecurity, this contrast becomes even more important because decisions can lead to consequences that are beyond the scope of the project. Therefore, Covey's principle encourages me to consider what the intended outcome should be before choosing a relevant path.</p>
+    <div class="works-cited">
+      <h4>Works Cited</h4>
+      <p>Covey, Stephen R. <em>The Seven Habits of Highly Effective People: Restoring the Character Ethic.</em> Simon and Schuster, 1989.</p>
+    </div>
+  </article>
+</section>
+
 <!-- ================= RESUME ================= -->
 <section class="wrap" id="resume">
   <div class="head">
     <div>
-      <span class="num">03</span>
+      <span class="num">04</span>
       <h2>Resume</h2>
     </div>
     <div>
@@ -429,7 +471,7 @@
 <!-- ================= CONTACT / FOOTER ================= -->
 <footer class="wrap" id="contact">
   <div class="footer-head">
-    <span class="num mono">04</span>
+    <span class="num mono">05</span>
     <h2>Let's build something.</h2>
   </div>
   <div class="footer-row">
@@ -529,7 +571,7 @@
   onScroll();
 
   // ---------- active nav link ----------
-  var sections = ['forecast','mission','resume','contact'].map(function(id){ return document.getElementById(id); });
+  var sections = ['forecast','mission','projects','resume','contact'].map(function(id){ return document.getElementById(id); });
   var links = document.querySelectorAll('#navLinks a');
   if('IntersectionObserver' in window){
     var obs = new IntersectionObserver(function(entries){
